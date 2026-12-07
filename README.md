@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/hanhan8866/makefun-cat-review-26/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 [![reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/hanhan8866/makefun-cat-review-26/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 
-One line, the honest review your cat would give you as its human.
+One line, the honest review your cat would give you — adequate overall, but the snacks are always late.
 
-> Two stars: slow dinner, closed doors, excellent laptop bed; my 3am laps are 'noise,' but your 7am alarm is 'necessary.'
+> My cat's official verdict on me: 'adequate, but the snacks are always late.'
 
 ## Run it
 
