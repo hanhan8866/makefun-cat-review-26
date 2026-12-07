@@ -6,7 +6,7 @@ Writes the single honest review the cat would give its human to
 """
 import os
 
-LINE = "Two stars: slow dinner, closed doors, excellent laptop bed; my 3am laps are 'noise,' but your 7am alarm is 'necessary.'"
+LINE = "My cat's official verdict on me: 'adequate, but the snacks are always late.'"
 
 # The cat review must fit the 120-character cap and say something.
 chars = len(LINE)
